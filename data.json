@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:34:00+09:00",
+  "updatedAt": "2026-12-01T07:05:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -115,17 +115,6 @@
       "cat": "veg",
       "emoji": "🧄",
       "tags": []
-    },
-    {
-      "id": "cold-protein-01",
-      "name": "반숙란",
-      "qty": "20개",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🥚",
-      "tags": [
-        "우선 소진"
-      ]
     },
     {
       "id": "cold-protein-02",
@@ -709,15 +698,15 @@
             "id": "2026-12-01-breakfast-kids",
             "who": "도아·도현",
             "whoIcon": "🧸",
-            "title": "백설기 · 반숙란 · 우유",
+            "title": "백설기 · 계란후라이 · 우유",
             "menu": [
               {
                 "icon": "🍡",
                 "text": "백설기 2덩이 따뜻하게 데우기"
               },
               {
-                "icon": "🥚",
-                "text": "반숙란 + 서울우유 A2플러스 우유"
+                "icon": "🍳",
+                "text": "계란후라이(또는 스크램블) + 서울우유 A2플러스 우유"
               },
               {
                 "icon": "🍇",
@@ -731,15 +720,15 @@
             "id": "2026-12-01-breakfast-adult",
             "who": "은지님",
             "whoIcon": "🌿",
-            "title": "그릭요거트 · 반숙란 · 샐러드",
+            "title": "그릭요거트 · 계란후라이 · 샐러드",
             "menu": [
               {
                 "icon": "🥛",
                 "text": "유청 뺀 그릭요거트 + 냉동 블루베리"
               },
               {
-                "icon": "🥚",
-                "text": "반숙란 1~2개 + 샐러드 1팩"
+                "icon": "🍳",
+                "text": "계란후라이(또는 삶은 계란) + 샐러드 1팩"
               },
               {
                 "icon": "🥖",
@@ -874,7 +863,7 @@
       "day": "화",
       "today": true,
       "pill": "오늘",
-      "breakfast": "백설기 · 반숙란 · 그릭요거트",
+      "breakfast": "백설기 · 계란후라이 · 그릭요거트",
       "lunch": "기관·회사 식사",
       "dinner": "소고기 무국 · 무볶음 · 대구스테이크",
       "lunchPass": true
@@ -883,7 +872,7 @@
       "date": "2026-12-02",
       "day": "수",
       "today": false,
-      "breakfast": "네모바게트 · 반숙란 · 우유",
+      "breakfast": "네모바게트 · 계란후라이 · 우유",
       "lunch": "기관·회사 식사",
       "dinner": "버섯 양배추 그라탕 · 치킨가스",
       "lunchPass": true
