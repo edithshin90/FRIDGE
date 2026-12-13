@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:04:00+09:00",
+  "updatedAt": "2026-12-13T20:14:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -146,7 +146,7 @@
     {
       "id": "cold-veg-07",
       "name": "샐러드",
-      "qty": "5팩",
+      "qty": "4팩",
       "loc": "cold",
       "cat": "veg",
       "emoji": "🥗",
@@ -207,14 +207,12 @@
     },
     {
       "id": "cold-protein-13",
-      "name": "닭다리살 정육 (냉장)",
-      "qty": "마니커 500g (11/30) + 하림 350g (12/14 새벽 도착 예정)",
+      "name": "하림 자연실록 닭다리살 정육 (냉장)",
+      "qty": "350g (12/14 새벽 도착 예정)",
       "loc": "cold",
       "cat": "protein",
       "emoji": "🍗",
-      "tags": [
-        "우선 소진"
-      ]
+      "tags": []
     },
     {
       "id": "cold-protein-15",
@@ -223,17 +221,6 @@
       "loc": "cold",
       "cat": "protein",
       "emoji": "🥩",
-      "tags": [
-        "우선 소진"
-      ]
-    },
-    {
-      "id": "cold-protein-14",
-      "name": "비비고 연어 스테이크 허브&페퍼",
-      "qty": "60g × 2개 (11/30 새벽 도착)",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🐟",
       "tags": [
         "우선 소진"
       ]
@@ -334,42 +321,6 @@
         "우선 소진"
       ],
       "note": "11/24 만든 국"
-    },
-    {
-      "id": "cold-dish-02",
-      "name": "버섯 양배추 그라탕",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🧀",
-      "tags": [
-        "우선 소진"
-      ],
-      "note": "11/24 만든 반찬"
-    },
-    {
-      "id": "cold-dish-03",
-      "name": "소고기 무국",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🍲",
-      "tags": [
-        "우선 소진"
-      ],
-      "note": "11/24 만든 국 (12/1 저녁 사용)"
-    },
-    {
-      "id": "cold-dish-04",
-      "name": "무볶음",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🥢",
-      "tags": [
-        "우선 소진"
-      ],
-      "note": "11/24 만든 반찬 (12/1 저녁 사용)"
     },
     {
       "id": "cold-dish-05",
@@ -591,15 +542,6 @@
       "tags": []
     },
     {
-      "id": "frozen-03",
-      "name": "고추장양념육",
-      "qty": "있음",
-      "loc": "frozen",
-      "cat": "meal",
-      "emoji": "🥩",
-      "tags": []
-    },
-    {
       "id": "frozen-05",
       "name": "치킨가스",
       "qty": "약 4장",
@@ -635,15 +577,6 @@
       "emoji": "🐟",
       "tags": [],
       "note": "12/1 저녁 2덩이 사용 기준"
-    },
-    {
-      "id": "frozen-08",
-      "name": "동태살",
-      "qty": "2덩이",
-      "loc": "frozen",
-      "cat": "meal",
-      "emoji": "🐟",
-      "tags": []
     },
     {
       "id": "frozen-09",
