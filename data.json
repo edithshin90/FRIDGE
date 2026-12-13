@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:24:00+09:00",
+  "updatedAt": "2026-12-13T20:26:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -135,6 +135,17 @@
       "cat": "protein",
       "emoji": "🥚",
       "tags": []
+    },
+    {
+      "id": "cold-protein-01b",
+      "name": "명란젓",
+      "qty": "1통",
+      "loc": "cold",
+      "cat": "protein",
+      "emoji": "🐟",
+      "tags": [
+        "우선 소진"
+      ]
     },
     {
       "id": "cold-protein-02",
@@ -301,6 +312,15 @@
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🥗",
+      "tags": []
+    },
+    {
+      "id": "cold-sauce-04b",
+      "name": "딸기잼 · 로다키노 복숭아잼",
+      "qty": "각 1병",
+      "loc": "cold",
+      "cat": "kimchi",
+      "emoji": "🍓",
       "tags": []
     },
     {
