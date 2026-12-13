@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:34:00+09:00",
+  "updatedAt": "2026-12-13T17:04:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -188,7 +188,7 @@
     {
       "id": "cold-protein-06",
       "name": "우유 (서울우유 A2플러스 1.7L)",
-      "qty": "있음 (11/30 새벽 도착)",
+      "qty": "있음 (11/30 도착 + 12/14 새벽 도착 예정)",
       "loc": "cold",
       "cat": "protein",
       "emoji": "🥛",
@@ -197,9 +197,18 @@
       ]
     },
     {
+      "id": "cold-protein-20",
+      "name": "ORGA 우리콩 손맛 두부",
+      "qty": "300g × 2 (12/14 새벽 도착 예정)",
+      "loc": "cold",
+      "cat": "protein",
+      "emoji": "🧈",
+      "tags": []
+    },
+    {
       "id": "cold-protein-13",
-      "name": "마니커 닭다리살 정육 (냉장)",
-      "qty": "500g (11/30 새벽 도착)",
+      "name": "닭다리살 정육 (냉장)",
+      "qty": "마니커 500g (11/30) + 하림 350g (12/14 새벽 도착 예정)",
       "loc": "cold",
       "cat": "protein",
       "emoji": "🍗",
@@ -421,8 +430,8 @@
     },
     {
       "id": "cold-sauce-01",
-      "name": "간장 · 홍영의 붉은대게 백간장",
-      "qty": "있음 (+500ml 11/30 도착)",
+      "name": "간장 · 백간장 · 청정원 맛술",
+      "qty": "간장·백간장 + 맛술 830ml (12/14 새벽 도착 예정)",
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🧂",
@@ -570,6 +579,15 @@
       "loc": "frozen",
       "cat": "meal",
       "emoji": "🍔",
+      "tags": []
+    },
+    {
+      "id": "frozen-23",
+      "name": "미국산 대패 우삼겹",
+      "qty": "1kg (12/14 새벽 도착 예정)",
+      "loc": "frozen",
+      "cat": "meal",
+      "emoji": "🥩",
       "tags": []
     },
     {
@@ -724,6 +742,15 @@
       "loc": "frozen",
       "cat": "kids",
       "emoji": "🍬",
+      "tags": []
+    },
+    {
+      "id": "frozen-24",
+      "name": "마켓소풍 1+1 알까기 들깨수제비",
+      "qty": "1세트 (12/15 화 문고리 배송 예정)",
+      "loc": "frozen",
+      "cat": "meal",
+      "emoji": "🍲",
       "tags": []
     },
     {
