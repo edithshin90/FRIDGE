@@ -1,112 +1,87 @@
 {
-  "updatedAt": "2026-12-13T20:14:00+09:00",
+  "updatedAt": "2026-12-13T20:24:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
   "items": [
     {
-      "id": "cold-fruit-08",
-      "name": "맛난이금실 딸기 다라이",
-      "qty": "1개 (12/4 마켓소풍 문고리배송)",
-      "loc": "cold",
-      "cat": "fruit",
-      "emoji": "🍓",
-      "tags": [
-        "우선 소진"
-      ]
-    },
-    {
-      "id": "cold-fruit-09",
-      "name": "엔비 팬시 사과",
-      "qty": "2.2kg 1박스 (12/4 마켓소풍 문고리배송)",
+      "id": "cold-fruit-01",
+      "name": "노란 사과 · 빨간 사과",
+      "qty": "노란 3개 · 빨간 3개",
       "loc": "cold",
       "cat": "fruit",
       "emoji": "🍎",
       "tags": []
     },
     {
-      "id": "cold-fruit-10",
-      "name": "감말랭이",
-      "qty": "1팩 (12/4 마켓소풍 문고리배송)",
-      "loc": "cold",
-      "cat": "fruit",
-      "emoji": "🟠",
-      "tags": []
-    },
-    {
-      "id": "cold-fruit-11",
-      "name": "아이얌 순찐밤 · 젤리 · 쿠키 간식",
-      "qty": "순찐밤 2봉 · 베어젤리 2 · 트롤리 · 포켓몬쿠키 2 (12/11 새벽 도착)",
-      "loc": "cold",
-      "cat": "kids",
-      "emoji": "🌰",
-      "tags": []
-    },
-    {
-      "id": "cold-fruit-01",
-      "name": "샤인머스켓",
-      "qty": "0.5송이",
-      "loc": "cold",
-      "cat": "fruit",
-      "emoji": "🍇",
-      "tags": [
-        "우선 소진"
-      ],
-      "note": "알이 떨어지기 전에 아이 간식으로"
-    },
-    {
       "id": "cold-fruit-02",
-      "name": "배",
-      "qty": "3개",
-      "loc": "cold",
-      "cat": "fruit",
-      "emoji": "🍐",
-      "tags": [
-        "우선 소진"
-      ]
-    },
-    {
-      "id": "cold-fruit-04",
       "name": "귤",
-      "qty": "2봉지 (약 15개)",
+      "qty": "여러 개",
       "loc": "cold",
       "cat": "fruit",
       "emoji": "🍊",
       "tags": []
     },
     {
-      "id": "cold-fruit-05",
-      "name": "사과대추",
-      "qty": "1팩",
+      "id": "cold-fruit-03",
+      "name": "생블루베리",
+      "qty": "1팩 (소포장)",
       "loc": "cold",
       "cat": "fruit",
-      "emoji": "🍎",
+      "emoji": "🫐",
       "tags": [
         "우선 소진"
       ]
     },
     {
-      "id": "cold-fruit-06",
-      "name": "대추",
-      "qty": "있음",
+      "id": "cold-fruit-04",
+      "name": "감말랭이",
+      "qty": "1팩",
       "loc": "cold",
       "cat": "fruit",
-      "emoji": "🫘",
+      "emoji": "🟠",
       "tags": []
     },
     {
-      "id": "cold-fruit-07",
+      "id": "cold-fruit-05",
+      "name": "복숭아조림",
+      "qty": "1병",
+      "loc": "cold",
+      "cat": "fruit",
+      "emoji": "🍑",
+      "tags": []
+    },
+    {
+      "id": "cold-fruit-06",
       "name": "삶은밤",
-      "qty": "있음",
+      "qty": "지퍼백 1봉",
       "loc": "cold",
       "cat": "fruit",
       "emoji": "🌰",
       "tags": []
     },
     {
-      "id": "cold-veg-09",
+      "id": "cold-fruit-07",
+      "name": "아이얌 순찐밤 · 젤리 · 쿠키 간식",
+      "qty": "순찐밤 2봉 · 베어젤리 2 · 트롤리 · 포켓몬쿠키 2 (12/11 도착)",
+      "loc": "cold",
+      "cat": "kids",
+      "emoji": "🌰",
+      "tags": []
+    },
+    {
+      "id": "cold-fruit-08",
+      "name": "돈시몬 오렌지주스 · 칠성사이다 제로",
+      "qty": "미니팩 1 · 캔 1",
+      "loc": "cold",
+      "cat": "fruit",
+      "emoji": "🧃",
+      "tags": []
+    },
+    {
+      "id": "cold-veg-01",
       "name": "알배추",
-      "qty": "1통 (12/4 마켓소풍 문고리배송)",
+      "qty": "1통",
       "loc": "cold",
       "cat": "veg",
       "emoji": "🥬",
@@ -117,7 +92,7 @@
     {
       "id": "cold-veg-02",
       "name": "배추",
-      "qty": "2포기",
+      "qty": "1통",
       "loc": "cold",
       "cat": "veg",
       "emoji": "🥬",
@@ -126,7 +101,7 @@
     {
       "id": "cold-veg-03",
       "name": "양배추",
-      "qty": "약 100g (한 주먹)",
+      "qty": "지퍼백 반통",
       "loc": "cold",
       "cat": "veg",
       "emoji": "🥬",
@@ -137,14 +112,14 @@
     {
       "id": "cold-veg-04",
       "name": "무",
-      "qty": "0.5통",
+      "qty": "반통",
       "loc": "cold",
       "cat": "veg",
       "emoji": "🥬",
       "tags": []
     },
     {
-      "id": "cold-veg-08",
+      "id": "cold-veg-05",
       "name": "다진마늘",
       "qty": "있음",
       "loc": "cold",
@@ -153,38 +128,47 @@
       "tags": []
     },
     {
-      "id": "cold-protein-02",
+      "id": "cold-protein-01",
       "name": "계란 (유정란 30구)",
-      "qty": "있음 (+자연애찬 유정란 30구 12/11 새벽 도착)",
+      "qty": "있음 (12/11 도착)",
       "loc": "cold",
       "cat": "protein",
       "emoji": "🥚",
       "tags": []
     },
     {
-      "id": "cold-protein-05",
-      "name": "명란젓",
-      "qty": "있음",
+      "id": "cold-protein-02",
+      "name": "반숙란",
+      "qty": "지퍼백 (있음)",
       "loc": "cold",
       "cat": "protein",
-      "emoji": "🐟",
+      "emoji": "🥚",
       "tags": [
         "우선 소진"
       ]
     },
     {
-      "id": "cold-protein-06",
+      "id": "cold-protein-03",
       "name": "우유 (서울우유 A2플러스 1.7L)",
-      "qty": "있음 (11/30 도착 + 12/14 새벽 도착 예정)",
+      "qty": "있음 (+12/14 새벽 도착 예정)",
       "loc": "cold",
       "cat": "protein",
       "emoji": "🥛",
+      "tags": []
+    },
+    {
+      "id": "cold-protein-04",
+      "name": "요즘 플레인 그릭요거트 · 서울우유 요거트",
+      "qty": "요즘 100g 1개 + 2.45L (+그릭요거트 메이커 200g×4 12/15 완성 예정)",
+      "loc": "cold",
+      "cat": "protein",
+      "emoji": "🥣",
       "tags": [
         "우선 소진"
       ]
     },
     {
-      "id": "cold-protein-20",
+      "id": "cold-protein-05",
       "name": "ORGA 우리콩 손맛 두부",
       "qty": "300g × 2 (12/14 새벽 도착 예정)",
       "loc": "cold",
@@ -193,7 +177,7 @@
       "tags": []
     },
     {
-      "id": "cold-protein-13",
+      "id": "cold-protein-06",
       "name": "하림 자연실록 닭다리살 정육 (냉장)",
       "qty": "350g (12/14 새벽 도착 예정)",
       "loc": "cold",
@@ -202,9 +186,9 @@
       "tags": []
     },
     {
-      "id": "cold-protein-15",
+      "id": "cold-protein-07",
       "name": "호주산 소고기 안창살 구이용",
-      "qty": "300g (11/30 새벽 도착)",
+      "qty": "300g",
       "loc": "cold",
       "cat": "protein",
       "emoji": "🥩",
@@ -213,163 +197,80 @@
       ]
     },
     {
-      "id": "cold-protein-16",
-      "name": "반숙란 (난각1번)",
-      "qty": "30구 (12/2 발송 · 문고리 배송)",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🥚",
-      "tags": []
-    },
-    {
-      "id": "cold-protein-17",
-      "name": "상하치즈 유기농 아기치즈 2STEP",
-      "qty": "20매 (12/3 새벽 도착 예정)",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🧀",
-      "tags": []
-    },
-    {
-      "id": "cold-protein-18",
-      "name": "밀도 우유로 만든 쌀 식빵",
-      "qty": "480g × 2개 (12/3 새벽 도착 예정)",
-      "loc": "cold",
-      "cat": "kids",
-      "emoji": "🍞",
-      "tags": [
-        "우선 소진"
-      ]
-    },
-    {
-      "id": "cold-protein-19",
-      "name": "신라명과 쫄깃한 생우유 식빵",
-      "qty": "390g (12/11 새벽 도착)",
-      "loc": "cold",
-      "cat": "kids",
-      "emoji": "🍞",
-      "tags": []
-    },
-    {
-      "id": "cold-protein-07",
-      "name": "그릭요거트 · 플레인 요거트",
-      "qty": "요즘 그릭 100g×3 + 서울우유 2.45L (12/11 새벽 도착)",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🥛",
-      "tags": [
-        "우선 소진"
-      ]
-    },
-    {
       "id": "cold-protein-08",
-      "name": "모짜렐라치즈",
-      "qty": "있음",
+      "name": "모짜렐라치즈 · 버터 (LURPAK 외)",
+      "qty": "LURPAK 250g · 가염·무염·기버터",
       "loc": "cold",
       "cat": "protein",
-      "emoji": "🧀",
+      "emoji": "🧈",
       "tags": []
     },
     {
       "id": "cold-protein-09",
-      "name": "가염버터",
-      "qty": "있음",
+      "name": "쌀 식빵 · 생우유 식빵",
+      "qty": "밀도 쌀식빵 · 신라명과 식빵",
       "loc": "cold",
       "cat": "protein",
-      "emoji": "🧈",
-      "tags": []
-    },
-    {
-      "id": "cold-protein-10",
-      "name": "무염버터",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🧈",
-      "tags": []
-    },
-    {
-      "id": "cold-protein-11",
-      "name": "기버터",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "protein",
-      "emoji": "🧈",
-      "tags": []
+      "emoji": "🍞",
+      "tags": [
+        "우선 소진"
+      ]
     },
     {
       "id": "cold-dish-01",
-      "name": "봄동 미소된장국",
-      "qty": "있음",
+      "name": "계란배추국",
+      "qty": "사각반찬통 1",
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🍲",
       "tags": [
         "우선 소진"
-      ],
-      "note": "11/24 만든 국"
+      ]
     },
     {
-      "id": "cold-dish-05",
-      "name": "소고기 계란볶음",
-      "qty": "있음",
+      "id": "cold-dish-02",
+      "name": "배추무침",
+      "qty": "반찬통 1",
       "loc": "cold",
       "cat": "kimchi",
-      "emoji": "🍳",
+      "emoji": "🥬",
       "tags": [
         "우선 소진"
-      ],
-      "note": "11/24 만든 반찬"
+      ]
+    },
+    {
+      "id": "cold-dish-03",
+      "name": "소고기볶음",
+      "qty": "분홍뚜껑 통 1",
+      "loc": "cold",
+      "cat": "kimchi",
+      "emoji": "🥩",
+      "tags": [
+        "우선 소진"
+      ]
+    },
+    {
+      "id": "cold-dish-04",
+      "name": "멸치볶음",
+      "qty": "반찬통 1",
+      "loc": "cold",
+      "cat": "kimchi",
+      "emoji": "🐟",
+      "tags": []
     },
     {
       "id": "cold-kimchi-01",
-      "name": "배추김치",
+      "name": "배추김치 · 백김치",
       "qty": "있음",
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🥬",
-      "tags": []
-    },
-    {
-      "id": "cold-kimchi-02",
-      "name": "백김치",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🥬",
-      "tags": []
-    },
-    {
-      "id": "cold-kimchi-03",
-      "name": "굴김치",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🦪",
-      "tags": []
-    },
-    {
-      "id": "cold-kimchi-04",
-      "name": "무말랭이",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🥢",
-      "tags": []
-    },
-    {
-      "id": "cold-kimchi-05",
-      "name": "피클",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🥒",
       "tags": []
     },
     {
       "id": "cold-sauce-01",
-      "name": "간장 · 백간장 · 청정원 맛술",
-      "qty": "간장·백간장 + 맛술 830ml (12/14 새벽 도착 예정)",
+      "name": "기장물산 다시팩 · 어린이 다시팩",
+      "qty": "있음",
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🧂",
@@ -377,119 +278,47 @@
     },
     {
       "id": "cold-sauce-02",
-      "name": "들기름",
-      "qty": "있음",
+      "name": "간장 · 백간장 · 청정원 맛술",
+      "qty": "있음 (+맛술 830ml 12/14 새벽 도착 예정)",
       "loc": "cold",
       "cat": "kimchi",
-      "emoji": "🫗",
+      "emoji": "🧂",
       "tags": []
     },
     {
       "id": "cold-sauce-03",
-      "name": "저당 고추장",
+      "name": "해찬들 된장·고추장 · 집된장(파우치)",
       "qty": "있음",
       "loc": "cold",
       "cat": "kimchi",
-      "emoji": "🌶️",
+      "emoji": "🫕",
       "tags": []
     },
     {
       "id": "cold-sauce-04",
-      "name": "까막장",
-      "qty": "있음",
+      "name": "폰타나 발사믹 · 오리엔탈 드레싱",
+      "qty": "각 1병",
       "loc": "cold",
       "cat": "kimchi",
-      "emoji": "🌶️",
+      "emoji": "🥗",
       "tags": []
     },
     {
       "id": "cold-sauce-05",
-      "name": "고춧가루",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🌶️",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-06",
-      "name": "발사믹식초",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🍶",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-07",
-      "name": "오리엔탈 드레싱",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🫗",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-08",
-      "name": "토마토소스",
-      "qty": "있음",
+      "name": "토마토소스 (LaSelva · 어린이용)",
+      "qty": "각 1병",
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🍅",
       "tags": []
     },
     {
-      "id": "cold-sauce-09",
-      "name": "딸기잼",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🍓",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-10",
-      "name": "땅콩버터",
+      "id": "cold-sauce-06",
+      "name": "들기름 · 저당 고추장 · 땅콩버터 등",
       "qty": "있음",
       "loc": "cold",
       "cat": "kimchi",
       "emoji": "🥜",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-11",
-      "name": "아몬드분말",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🌰",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-12",
-      "name": "통밀가루",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🌾",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-13",
-      "name": "잣",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kimchi",
-      "emoji": "🌰",
-      "tags": []
-    },
-    {
-      "id": "cold-sauce-14",
-      "name": "어린이 다시팩",
-      "qty": "있음",
-      "loc": "cold",
-      "cat": "kids",
-      "emoji": "🧂",
       "tags": []
     },
     {
