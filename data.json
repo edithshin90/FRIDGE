@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:02:00+09:00",
+  "updatedAt": "2026-12-14T22:44:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -77,17 +77,6 @@
       "cat": "fruit",
       "emoji": "🧃",
       "tags": []
-    },
-    {
-      "id": "cold-veg-01",
-      "name": "알배추",
-      "qty": "1통",
-      "loc": "cold",
-      "cat": "veg",
-      "emoji": "🥬",
-      "tags": [
-        "우선 소진"
-      ]
     },
     {
       "id": "cold-veg-02",
@@ -371,7 +360,7 @@
     {
       "id": "frozen-23",
       "name": "미국산 대패 우삼겹",
-      "qty": "1kg (12/14 새벽 도착 예정)",
+      "qty": "1kg 중 일부 사용",
       "loc": "frozen",
       "cat": "meal",
       "emoji": "🥩",
