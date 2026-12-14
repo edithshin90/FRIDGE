@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:35:00+09:00",
+  "updatedAt": "2026-12-15T07:46:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -7,7 +7,7 @@
     {
       "id": "cold-fruit-01",
       "name": "노란 사과 · 빨간 사과",
-      "qty": "노란 3개 · 빨간 3개",
+      "qty": "노란 2개 · 빨간 3개",
       "loc": "cold",
       "cat": "fruit",
       "emoji": "🍎",
