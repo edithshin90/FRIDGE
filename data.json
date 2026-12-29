@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:34:00+09:00",
+  "updatedAt": "2026-12-29T17:04:00+09:00",
   "source": "kitchen/fridge.md",
   "title": "은지님네 냉장고",
   "subtitle": "냉장실 · 냉동실 · 김치냉장고 재료를 한 번에 볼 수 있어요",
@@ -398,6 +398,15 @@
       "id": "frozen-23",
       "name": "미국산 대패 우삼겹",
       "qty": "1kg 중 일부 사용",
+      "loc": "frozen",
+      "cat": "meal",
+      "emoji": "🥩",
+      "tags": []
+    },
+    {
+      "id": "frozen-26",
+      "name": "일가 양념 돈왕구이",
+      "qty": "2kg (400g × 5팩, 12/29 주문 배송 예정)",
       "loc": "frozen",
       "cat": "meal",
       "emoji": "🥩",
